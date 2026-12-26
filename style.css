@@ -1,72 +1,145 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing: border-box;
-}
-
-body{
+body {
     font-family: Arial, sans-serif;
-    line-height: 1.6;
-    color: rgb(0,62,7);
-    background:azure;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
 }
 
-header{
-    background-color: rgb(0, 62, 7);
-    color:azure;
+header {
+    background-color: #4c7c59;
+    color: white;
     text-align: center;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    height:100px;
-    padding-top: 20px;
+    padding: 20px;
 }
 
-nav{
-    background-color: rgb(221, 248, 235);
+header h1 {
+    margin: 0;
+}
+
+.container {
+    width: 85%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #315b3d;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+}
+
+#search {
+    width: 96%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+.menu {
     display: flex;
-    flex-direction: row;
-    justify-content: center;
     flex-wrap: wrap;
-    row-gap: 6px;
-    gap:15px;
-    padding: 10px 20px;
+    gap: 15px;
 }
 
-nav a {
-    color:rgb(0,62,7);
-    display: inline-block;
-    margin: 5px 9px;
-    text-decoration: none;
-    font-weight:600;
-    white-space: nowrap;
-    padding: 2px 0;
-    line-height: 1.2;
+.food-item {
+    background-color: #edf5ee;
+    border: 1px solid #cbdccf;
+    border-radius: 6px;
+    padding: 15px;
+    width: 175px;
+    text-align: center;
 }
 
-nav a:hover{
-    text-decoration: underline;
+.food-item h3 {
+    color: #315b3d;
 }
 
-main {
-    width: 90%;
-    max-width: 1000px;
-    margin: 22px auto;
+button {
+    background-color: #4c7c59;
+    color: white;
+    border: none;
+    padding: 9px 13px;
+    border-radius: 4px;
+    cursor: pointer;
 }
 
-section {
-    margin-bottom: 20px;
-    padding: 22px;
-    background: azure;
-    border: 1px solid #ddd;
+button:hover {
+    background-color: #315b3d;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #edf5ee;
+}
+
+.quantity {
+    width: 50px;
+    padding: 5px;
+}
+
+.remove-button {
+    background-color: #b64040;
+}
+
+.bill {
+    width: 280px;
+    margin: 20px 0 0 auto;
+    padding: 15px;
+    background-color: #edf5ee;
     border-radius: 6px;
 }
 
+.bill p, .bill h3 {
+    margin: 10px 0;
+}
 
-button {
-    margin: 5px 5px 5px 0;
-    padding: 9px 14px;
-    border: 0;
-    border-radius: 4px;
-    color: azure;
-    background: rgb(0, 62, 7);
-    cursor: pointer;
+.order-button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+}
+
+footer {
+    background-color: #4c7c59;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        padding: 12px;
+    }
+
+    .food-item {
+        width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+
+    .bill {
+        width: auto;
+    }
 }
